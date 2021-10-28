@@ -1,6 +1,6 @@
 <p align="left">
     <a href="https://matrix.to/#/+moni-go-mani:matrix.org">
-        <img src="https://img.shields.io/matrix/MoniGoMani-Testing:matrix.org?label=Matrix&logo=matrix" alt="Join MoniGoMani on Matrix">
+        <img src="https://img.shields.io/matrix/MoniGoMani-Testing:matrix.org?label=Matrix%20Community&logo=matrix" alt="Join MoniGoMani on Matrix">
     </a>  <a href="https://discord.gg/xFZ9bB6vEz">
         <img src="https://img.shields.io/discord/819237123009150977?label=Discord%20Server&logo=discord" alt="Join CryptoStonksShallRise on Discord">
     </a> <a href="https://github.com/Rikj000/MoniGoMani/releases">
@@ -9,7 +9,7 @@
         <img src="https://img.shields.io/github/v/release/Rikj000/MoniGoMani?include_prereleases&label=Latest%20Release&logo=github" alt="Latest Official Release on GitHub">
     </a> <a href="https://github.com/Rikj000/MoniGoMani/blob/main/LICENSE">
         <img src="https://img.shields.io/github/license/Rikj000/MoniGoMani?label=License&logo=gnu" alt="GNU General Public License">
-    </a> <a href="https://github.com/Rikj000/MoniGoMani/wiki">
+    </a> <a href="https://monigomani.readthedocs.io/">
         <img src="https://img.shields.io/badge/Docs-MoniGoMani-blue?logo=libreoffice&logoColor=white" alt="The current place where you can find all MoniGoMani Documentation!">
     </a> <a href="https://www.freqtrade.io/en/latest/">
         <img src="https://img.shields.io/badge/Trading%20Bot-Freqtrade-blue?logo=probot&logoColor=white" alt="Freqtrade - The open source crypto day-trading bot">
@@ -47,7 +47,7 @@ This is the documentation available **for the latest Official MoniGoMani `develo
 It's usually more up to date, but it there might also be sections for which documentation is still incomplete and/or unavailable. 
 **Only use the `development` branch if you can bring solutions to the table** & don't need to riddle me with questions!
 
-It can be found under the [Documentation](https://github.com/Rikj000/MoniGoMani/tree/development/Documentation) folder on the `development` branch:
+It can be found on the [MoniGoMani - Read the Docs Website](https://monigomani.readthedocs.io/) or under the [Documentation](https://github.com/Rikj000/MoniGoMani/tree/development/Documentation) folder on the `development` branch:
 - [**Docs-VeryQuickStart**](https://github.com/Rikj000/MoniGoMani/tree/development/Documentation/Docs-VeryQuickStart.md)
 - [**Docs-MoniGoMani**](https://github.com/Rikj000/MoniGoMani/tree/development/Documentation/Docs-MoniGoMani.md)
 - [**Docs-MGM-Hurry**](https://github.com/Rikj000/MoniGoMani/tree/development/Documentation/Docs-MGM-Hurry.md)
