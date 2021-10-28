@@ -2,7 +2,7 @@
     <a href="https://matrix.to/#/+moni-go-mani:matrix.org">
         <img src="https://img.shields.io/matrix/MoniGoMani-Testing:matrix.org?label=Matrix%20Community&logo=matrix" alt="Join MoniGoMani on Matrix">
     </a>  <a href="https://discord.gg/xFZ9bB6vEz">
-        <img src="https://img.shields.io/discord/819237123009150977?label=Discord%20Server&logo=discord" alt="Join CryptoStonksShallRise on Discord">
+        <img src="https://img.shields.io/discord/819237123009150977?label=Discord%20Server&logo=discord" alt="Join MoniGoMani on Discord">
     </a> <a href="https://github.com/Rikj000/MoniGoMani/releases">
         <img src="https://img.shields.io/github/downloads/Rikj000/MoniGoMani/total?label=Total%20Downloads&logo=github" alt="Total Releases Downloaded from GitHub">
     </a> <a href="https://github.com/Rikj000/MoniGoMani/releases/latest">
@@ -33,6 +33,7 @@ There usually are 2 versions of the MoniGoMani Documentation available.
 Take your time to get familiar with the documentation for the version you plan on using!
 
 ### MoniGoMani `main` branch documentation
+⚠️ **Warning:** Currently the `main` branch is highly outdated, it's recommended to stick to a `source` install on the  `development` branch!
 This is the documentation available **for the latest Official MoniGoMani Release** and what the general user should stick to.
 
 It can be found under the [Documentation](https://github.com/Rikj000/MoniGoMani/tree/main/Documentation) folder on the `main` branch:
